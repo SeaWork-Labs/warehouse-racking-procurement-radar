@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "仓储货架招投标商机查询"
+display_name_en: "Warehouse Racking Tender Opportunity Search"
+short_description: "发现仓储货架招投标线索并依据公告核验货架类型、承载与供货范围"
+description: "查询托盘、横梁、贯通、穿梭、悬臂、移动及立体库货架公告；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $warehouse-racking-procurement-radar 查找仓储货架招投标线索，并按公告核验货架类型、布局承载、安装配套和采购阶段。"
+examples_zh:
+  - "查全国近30天仓储货架采购公告，先看第1页。"
+  - "查江苏仓储货架项目，区分托盘货架、穿梭货架和立体库配套。"
+  - "分析近6个月仓储货架招投标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide warehouse racking procurement notices from the past 30 days, starting with page one."
+  - "Find warehouse racking projects in Jiangsu, distinguishing pallet racks, shuttle racks and high-bay warehouse integration."
+  - "Analyze the regional distribution of warehouse racking tender notices over six months, stating sample limits."
+interface:
+  display_name: "仓储货架招投标商机查询"
+  short_description: "发现仓储货架招投标线索并依据公告核验货架类型、承载与供货范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $warehouse-racking-procurement-radar 查找并核验仓储货架招投标商机。"
